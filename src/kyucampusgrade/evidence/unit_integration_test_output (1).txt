@@ -1,0 +1,16 @@
+test_tc01_submit_and_get_mark_normal (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc01_submit_and_get_mark_normal) ... ok
+test_tc02_invalid_mark_above_100_raises (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc02_invalid_mark_above_100_raises) ... ok
+test_tc03_invalid_mark_negative_or_bool_raises (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc03_invalid_mark_negative_or_bool_raises) ... ok
+test_tc04_unknown_student_raises (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc04_unknown_student_raises) ... ok
+test_tc05_unauthorized_lecturer_rejected (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc05_unauthorized_lecturer_rejected) ... ok
+test_tc06_request_id_deduplicates_retried_submit_mark (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc06_request_id_deduplicates_retried_submit_mark) ... ok
+test_tc07_subscription_lease_expires_after_timeout (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc07_subscription_lease_expires_after_timeout) ... ok
+test_tc08_unsubscribe_stops_notifications (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc08_unsubscribe_stops_notifications) ... ok
+test_tc09_unreachable_listener_removed_without_blocking_others (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc09_unreachable_listener_removed_without_blocking_others) ... ok
+test_tc10_callback_calling_get_mark_does_not_deadlock (tests.test_unit_store_and_service.TestMarksStoreAndService.test_tc10_callback_calling_get_mark_does_not_deadlock) ... ok
+test_tc11_separate_processes_submit_publish_and_notify (tests.test_integration_multiprocess.TestMultiProcessIntegration.test_tc11_separate_processes_submit_publish_and_notify) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 4.570s
+
+OK
