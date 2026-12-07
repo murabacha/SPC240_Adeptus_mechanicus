@@ -1,0 +1,16 @@
+KYUCampusGrade Performance Benchmark Summary (Section 7.4)
+==============================================================================
+Scenario                     Workers   Reqs   Mean(ms)    P95(ms)  Throughput(req/s)
+------------------------------------------------------------------------------
+local_call                         1    400     0.0790     0.1317           12479.26
+remote_call_sequential             1    400     0.6324     1.1865            1577.59
+remote_rpc_16clients               1    320     6.1205    12.4839            1719.52
+remote_rpc_16clients               2    320     6.3753    12.9371            1691.08
+remote_rpc_16clients               4    320     9.0422    18.2652            1366.89
+remote_rpc_16clients               8    320     6.8979    13.8155            1716.34
+remote_rpc_16clients              16    320     8.2752    16.8421            1518.26
+remote_io_6ms_16clients            1    160    98.1499   100.4301             145.87
+remote_io_6ms_16clients            2    160    48.4231    50.1269             290.32
+remote_io_6ms_16clients            4    160    23.8879    25.1844             562.54
+remote_io_6ms_16clients            8    160    12.5013    14.5017            1003.26
+remote_io_6ms_16clients           16    160    10.4711    17.0627            1063.76
