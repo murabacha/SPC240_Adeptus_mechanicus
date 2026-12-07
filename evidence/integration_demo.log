@@ -1,0 +1,19 @@
+=== KYUCampusGrade End-to-End Pyro5 Demo ===
+[Demo] Server registered at PYRO:GradeService@127.0.0.1:37045
+[Demo] Subscribing KYU001 and KYU002 (lease=120s)...
+  {'student_id': 'KYU001', 'unit_code': 'SPC2401', 'lease_seconds': 120.0, 'subscribed': True}
+  {'student_id': 'KYU002', 'unit_code': 'SPC2401', 'lease_seconds': 120.0, 'subscribed': True}
+[Demo] Submitted KYU001: SubmissionReceipt(request_id='dcde2e2429b24b188e72869ef4e03f48', student_id='KYU001', unit_code='SPC2401', mark=78, applied=True, deduplicated=False, submitted_count=1)
+[Demo] Submitted KYU002: SubmissionReceipt(request_id='4ab9aaac5eec4f4cbe0ee318eae06df5', student_id='KYU002', unit_code='SPC2401', mark=84, applied=True, deduplicated=False, submitted_count=2)
+[Demo] Published SPC2401 -> 2 notification(s) queued
+[Student:KYU002] NOTIFICATION received: unit=SPC2401, mark=84
+[Student:KYU001] NOTIFICATION received: unit=SPC2401, mark=78
+[Demo] Fetched marks via callback: KYU001={'SPC2401': 78}, KYU002={'SPC2401': 84}
+[Demo] Taking KYU002 offline and re-publishing SPC2401...
+[Student:KYU001] NOTIFICATION received: unit=SPC2401, mark=78
+[Demo] Server stats after dead listener eviction: {'submitted_count': 2, 'active_subscriptions': 1, 'event_history_count': 2}
+[Demo] Injecting 0.40s delay (client timeout 0.25s) to test at-most-once retry...
+[Demo] Retried submitMark result: SubmissionReceipt(request_id='4af88f6328cf495dbf0040fb18672a22', student_id='KYU003', unit_code='SPC2401', mark=90, applied=False, deduplicated=True, submitted_count=3)
+[Demo] KYU003 mark confirmed via getMark: 90
+[Demo] Unsubscribing KYU001: True
+=== Demo complete ===

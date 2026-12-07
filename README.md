@@ -24,7 +24,21 @@
 │   ├── lecturer_client.py   # Lecturer CLI & client wrapper
 │   ├── student_client.py    # Student CLI & callback daemon wrapper
 │   └── demo.py              # Automated end-to-end demo script
+├── tests/
+│   ├── conftest_helpers.py
+│   ├── test_unit_store_and_service.py
+│   ├── test_integration_multiprocess.py
+│   ├── test_concurrency_and_failures.py
+│   └── benchmark_performance.py
+├── docs/
+│   ├── report.md            # Complete Sections 1–5, 7 & 8.3 report
+│   ├── report.pdf           # Compiled PDF report with diagrams & plots
+│   ├── class_diagram.svg / .png
+│   ├── architecture_diagram.svg / .png
+│   └── CONTRIBUTION_STATEMENT_TEMPLATE.md
+├── evidence/                # Captured test logs, failure logs, CSV & plots
 ├── TEAM.md                  # Group name, members, reg numbers, and roles
+├── CONTRIBUTING.md          # Branching, PR, review, and tagging guide
 ├── requirements.txt
 └── README.md
 ```
@@ -121,4 +135,18 @@ PYTHONPATH=src python -m kyucampusgrade.lecturer_client \
 ### Single-Command End-to-End Demo
 ```bash
 PYTHONPATH=src python -m kyucampusgrade.demo
+```
+
+---
+
+## 5. Running Tests & Benchmarks
+
+Run all unit, multi-process integration, concurrency, and failure tests:
+```bash
+python -m unittest discover -s tests -v
+```
+
+Run the Section 7.4 performance benchmark (generates `evidence/performance_results.csv` and SVG plots):
+```bash
+python tests/benchmark_performance.py --out-dir evidence
 ```
