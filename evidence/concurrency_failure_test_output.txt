@@ -1,0 +1,11 @@
+test_tc12_25_concurrent_clients_no_lost_update_no_deadlock (tests.test_concurrency_and_failures.TestConcurrencyAndFailures.test_tc12_25_concurrent_clients_no_lost_update_no_deadlock) ... [Student:KYU001] NOTIFICATION received: unit=SPC2401, mark=51
+ok
+test_tc13_stop_server_mid_call_logs_failure (tests.test_concurrency_and_failures.TestConcurrencyAndFailures.test_tc13_stop_server_mid_call_logs_failure) ... ok
+test_tc14_offline_subscribed_client_skipped_and_removed (tests.test_concurrency_and_failures.TestConcurrencyAndFailures.test_tc14_offline_subscribed_client_skipped_and_removed) ... [Student:KYU_LIVE] NOTIFICATION received: unit=SPC2401
+ok
+test_tc15_network_delay_timeout_retry_applies_at_most_once (tests.test_concurrency_and_failures.TestConcurrencyAndFailures.test_tc15_network_delay_timeout_retry_applies_at_most_once) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 12.705s
+
+OK
