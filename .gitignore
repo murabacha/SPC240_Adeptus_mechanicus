@@ -9,8 +9,7 @@ __pycache__/
 .venv/
 venv/
 env/
-workspace/
-
+.vscode/
 # Testing & coverage
 .pytest_cache/
 .coverage
